@@ -1681,7 +1681,7 @@ a {
 
 .footer__top-strip {
   background: white;
-  padding: 12px 0;
+  /* padding: 12px 0; */
 }
 
 .footer__top-inner {
