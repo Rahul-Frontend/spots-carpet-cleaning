@@ -165,6 +165,13 @@ a {
     opacity: 0.9;
 }
 
+.header__nav-list li a.active {
+    font-weight: 700;
+    opacity: 1;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
 .header__cta {
     flex-shrink: 0;
 }
@@ -680,7 +687,9 @@ a {
 .services__cta-browse,
 .services__cta-call {
   width: 220px;
+  min-height: 52px;
   height: 52px;
+  max-height: 52px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1328,8 +1337,7 @@ a {
   font-weight: 400;
   color: #4a5567;
   margin: 0;
-  padding-top: 0;
-  padding-bottom: 20px;
+  padding: 0 24px 20px 24px;
 }
 
 /* ============================================

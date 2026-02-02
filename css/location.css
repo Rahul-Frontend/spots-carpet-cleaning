@@ -2957,6 +2957,8 @@
     line-height: 1.6;
     color: #fff;
     margin: 0;
+    padding-left: 24px;
+    padding-right: 24px;
 }
 
 .location-faq__cta {
