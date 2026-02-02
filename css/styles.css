@@ -125,6 +125,11 @@ a {
 
 .header__logo {
     flex-shrink: 0;
+    outline: none;
+}
+
+.header__logo:focus {
+    outline: none;
 }
 
 .header__logo img {
@@ -1157,7 +1162,10 @@ a {
 }
 
 .promo__card-cta {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
   background: #ffcb05;
   color: #1a1a1a;
   border-radius: 50px;
@@ -1166,6 +1174,9 @@ a {
   font-size: 16px;
   font-weight: 600;
   white-space: nowrap;
+  max-width: none;
+  min-height: 44px;
+  box-sizing: border-box;
 }
 
 .promo__card-cta:hover {
@@ -1302,7 +1313,7 @@ a {
 .faq__answer {
   max-height: 0;
   overflow: hidden;
-  padding: 0 24px;
+  /* padding: 0 24px; */
   transition: max-height 0.35s ease;
 }
 

@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -371,43 +371,20 @@
 
                 <aside class="location-sidebar">
                     <div class="location-sidebar__form-wrap">
-                        <div class="location-sidebar__form-bg" role="presentation" aria-hidden="true"></div>
-                        <form class="location-sidebar__form" action="#" method="post" aria-label="Contact form">
-                            <div class="location-sidebar__field">
-                                <label for="location-fname">First name</label>
-                                <input type="text" id="location-fname" name="fname" placeholder="First name" required>
-                            </div>
-                            <div class="location-sidebar__row">
-                                <div class="location-sidebar__field">
-                                    <label for="location-email">Email</label>
-                                    <input type="email" id="location-email" name="email" placeholder="Email" required>
-                                </div>
-                                <div class="location-sidebar__field">
-                                    <label for="location-phone">Phone number</label>
-                                    <input type="tel" id="location-phone" name="phone" placeholder="Phone number">
-                                </div>
-                            </div>
-                            <div class="location-sidebar__field">
-                                <label for="location-topic">Choose a topic</label>
-                                <select id="location-topic" name="topic" aria-label="Choose a topic">
-                                    <option value="">Select one...</option>
-                                    <option value="residential">Residential Cleaning</option>
-                                    <option value="commercial">Commercial Cleaning</option>
-                                    <option value="quote">Quote Request</option>
-                                    <option value="other">Other</option>
-                                </select>
-                            </div>
-                            <div class="location-sidebar__field">
-                                <label for="location-message">Message</label>
-                                <textarea id="location-message" name="message" rows="4"
-                                    placeholder="Type your message."></textarea>
-                            </div>
-                            <div class="location-sidebar__field location-sidebar__field--checkbox">
-                                <input type="checkbox" id="location-terms" name="terms" required>
-                                <label for="location-terms">I accept the Terms</label>
-                            </div>
-                            <button type="submit" class="location-sidebar__submit btn btn--primary">Submit</button>
-                        </form>
+                        <div class="location-sidebar__search-bar">
+                            <input type="search" class="location-sidebar__search-input" placeholder="Search..." aria-label="Search" id="location-sidebar-search">
+                            <button type="button" class="location-sidebar__search-btn" aria-label="Search">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                            </button>
+                        </div>
+                        <h3 class="location-sidebar__categories-title">Categories</h3>
+                        <nav class="location-sidebar__categories" aria-label="Blog categories">
+                            <a href="#" class="location-sidebar__category-item">Eco-Friendly Cleaning</a>
+                            <a href="#" class="location-sidebar__category-item">Deep Cleaning</a>
+                            <a href="#" class="location-sidebar__category-item">DIY Cleaning</a>
+                            <a href="#" class="location-sidebar__category-item">Commercial & Office</a>
+                            <a href="#" class="location-sidebar__category-item">Health & Safety</a>
+                        </nav>
                     </div>
                     <div class="location-sidebar__articles">
                         <h3 class="location-sidebar__articles-title">Related Articles</h3>

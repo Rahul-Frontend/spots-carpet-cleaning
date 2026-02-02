@@ -133,4 +133,56 @@
       }
     });
   });
+
+  /* Blog slider (blog page) */
+  var blogSliderTrack = document.getElementById('blog-slider-track');
+  var blogSliderDots = document.getElementById('blog-slider-dots');
+  var blogSliderSection = document.getElementById('blog-slider');
+  var blogSlides = blogSliderTrack ? blogSliderTrack.querySelectorAll('.blog-slider__slide') : [];
+  var blogTotalSlides = blogSlides.length;
+  var blogCurrentSlide = 0;
+  var blogAutoplayInterval;
+
+  function goToBlogSlide(index) {
+    if (!blogSliderTrack || blogTotalSlides === 0) return;
+    blogCurrentSlide = (index + blogTotalSlides) % blogTotalSlides;
+    blogSliderTrack.style.transform = 'translateX(-' + blogCurrentSlide * 100 + '%)';
+    if (blogSliderDots) {
+      var dots = blogSliderDots.querySelectorAll('.blog-slider__dot');
+      dots.forEach(function (dot, i) {
+        var isActive = i === blogCurrentSlide;
+        dot.classList.toggle('is-active', isActive);
+        dot.setAttribute('aria-selected', isActive ? 'true' : 'false');
+      });
+    }
+  }
+
+  function nextBlogSlide() {
+    goToBlogSlide(blogCurrentSlide + 1);
+  }
+
+  function startBlogAutoplay() {
+    blogAutoplayInterval = setInterval(nextBlogSlide, 5000);
+  }
+
+  function stopBlogAutoplay() {
+    if (blogAutoplayInterval) {
+      clearInterval(blogAutoplayInterval);
+    }
+  }
+
+  if (blogSliderDots && blogTotalSlides > 0) {
+    blogSliderDots.querySelectorAll('.blog-slider__dot').forEach(function (dot, i) {
+      dot.addEventListener('click', function () {
+        goToBlogSlide(i);
+        stopBlogAutoplay();
+        startBlogAutoplay();
+      });
+    });
+    startBlogAutoplay();
+    if (blogSliderSection && blogSliderTrack) {
+      blogSliderSection.addEventListener('mouseenter', stopBlogAutoplay);
+      blogSliderSection.addEventListener('mouseleave', startBlogAutoplay);
+    }
+  }
 })();

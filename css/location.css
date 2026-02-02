@@ -47,6 +47,1083 @@
     background-image: url("../assets/surreyHeroBg.png");
 }
 
+.page-blog-details .location-hero__bg {
+    background-image: url("../assets/blog-details-bg.png");
+}
+
+.page-blog-details .location-hero__title {
+    font-size: clamp(1.5rem, 4vw + 1.5rem, 48px);
+    line-height: 1.1;
+    font-weight: 700;
+    max-width: 705px;
+}
+
+/* Blog details only: intro content (scoped – no effect on other pages) */
+.page-blog-details .blog-intro {
+    max-width: 100%;
+    min-width: 0;
+}
+
+.page-blog-details .blog-intro__title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(1.25rem, 2vw + 1rem, 1.5625rem);
+    line-height: 1.25;
+    font-weight: 700;
+    color: #000;
+    margin: 0 0 clamp(1rem, 2.5vw, 1.5rem);
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.page-blog-details .blog-intro__lead {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.9375rem, 1.25vw + 0.5rem, 1.0625rem);
+    line-height: 1.6;
+    color: #000;
+    margin: 0 0 clamp(1.5rem, 4vw, 2.25rem);
+}
+
+.page-blog-details .blog-intro__section {
+    margin-bottom: clamp(1.5rem, 4vw, 2.25rem);
+}
+
+.page-blog-details .blog-intro__section:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-intro__heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.125rem, 2vw + 0.6rem, 1.375rem);
+    line-height: 1.35;
+    color: #000;
+    margin: 0 0 clamp(0.75rem, 2vw, 1rem);
+}
+
+.page-blog-details .blog-intro__text {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #000;
+    margin: 0 0 clamp(1rem, 2vw, 1.25rem);
+}
+
+.page-blog-details .blog-intro__text:last-child {
+    margin-bottom: 0;
+}
+
+/* Blog details only: Hot Water Extraction block (scoped – no effect on other pages) */
+.page-blog-details .blog-details-hot-water {
+    margin-top: 20px;
+    padding-top: 0;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.page-blog-details .blog-details-hot-water__title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+    color: #1A202C;
+    margin: 0 0 clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-hot-water__section {
+    margin-bottom: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-hot-water__section:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-hot-water__heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.0625rem, 1.75vw + 0.6rem, 1.25rem);
+    line-height: 1.35;
+    color: #1F77D6;
+    margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.page-blog-details .blog-details-hot-water__text {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+}
+
+.page-blog-details .blog-details-hot-water__text:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-hot-water__list {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+    padding-left: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+.page-blog-details .blog-details-hot-water__list li {
+    margin-bottom: 0.35rem;
+}
+
+.page-blog-details .blog-details-hot-water__list li:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-hot-water__section:last-child .blog-details-hot-water__list:last-child {
+    margin-bottom: 0;
+}
+
+/* Blog details only: Dry Carpet Cleaning block (scoped – no effect on other pages) */
+.page-blog-details .blog-details-dry-cleaning {
+    margin-top: 20px;
+    padding-top: 0;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.page-blog-details .blog-details-dry-cleaning__title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+    color: #1A202C;
+    margin: 0 0 clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-dry-cleaning__section {
+    margin-bottom: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-dry-cleaning__section:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-dry-cleaning__heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.0625rem, 1.75vw + 0.6rem, 1.25rem);
+    line-height: 1.35;
+    color: #1F77D6;
+    margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.page-blog-details .blog-details-dry-cleaning__text {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+}
+
+.page-blog-details .blog-details-dry-cleaning__text:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-dry-cleaning__list {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+    padding-left: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+.page-blog-details .blog-details-dry-cleaning__list li {
+    margin-bottom: 0.35rem;
+}
+
+.page-blog-details .blog-details-dry-cleaning__list li:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-dry-cleaning__section:last-child .blog-details-dry-cleaning__list:last-child {
+    margin-bottom: 0;
+}
+
+/* Blog details only: Bonnet Cleaning + Encapsulation block (scoped – no effect on other pages) */
+.page-blog-details .blog-details-bonnet-encapsulation {
+    margin-top: 20px;
+    padding-top: 0;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.page-blog-details .blog-details-bonnet-encapsulation__method {
+    margin-bottom: clamp(2rem, 4vw, 2.75rem);
+}
+
+.page-blog-details .blog-details-bonnet-encapsulation__method:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-bonnet-encapsulation__title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+    color: #1A202C;
+    margin: 0 0 clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-bonnet-encapsulation__section {
+    margin-bottom: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-bonnet-encapsulation__section:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-bonnet-encapsulation__heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.0625rem, 1.75vw + 0.6rem, 1.25rem);
+    line-height: 1.35;
+    color: #1F77D6;
+    margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.page-blog-details .blog-details-bonnet-encapsulation__text {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+}
+
+.page-blog-details .blog-details-bonnet-encapsulation__text:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-bonnet-encapsulation__list {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+    padding-left: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+.page-blog-details .blog-details-bonnet-encapsulation__list li {
+    margin-bottom: 0.35rem;
+}
+
+.page-blog-details .blog-details-bonnet-encapsulation__list li:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-bonnet-encapsulation__section:last-child .blog-details-bonnet-encapsulation__list:last-child {
+    margin-bottom: 0;
+}
+
+/* Blog details only: DIY vs. Professional block (scoped – no effect on other pages) */
+.page-blog-details .blog-details-diy {
+    margin-top: 20px;
+    padding-top: 0;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.page-blog-details .blog-details-diy__title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+    color: #1A202C;
+    margin: 0 0 clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-diy__section {
+    margin-bottom: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-diy__section:last-of-type {
+    margin-bottom: clamp(1.5rem, 4vw, 2rem);
+}
+
+.page-blog-details .blog-details-diy__heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.0625rem, 1.75vw + 0.6rem, 1.25rem);
+    line-height: 1.35;
+    color: #1F77D6;
+    margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.page-blog-details .blog-details-diy__text {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+}
+
+.page-blog-details .blog-details-diy__text:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-diy__list {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+    padding-left: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+.page-blog-details .blog-details-diy__list li {
+    margin-bottom: 0.35rem;
+}
+
+.page-blog-details .blog-details-diy__list li:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-diy__section:last-of-type .blog-details-diy__list:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-diy__image-wrap {
+    width: 100%;
+    margin-top: clamp(1.5rem, 4vw, 2.5rem);
+    border-radius: clamp(8px, 2vw, 12px);
+    overflow: hidden;
+}
+
+.page-blog-details .blog-details-diy__image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    vertical-align: middle;
+}
+
+/* Blog details only: How Often to Clean (home-clean) block (scoped – no effect on other pages) */
+.page-blog-details .blog-details-home-clean {
+    margin-top: 20px;
+    padding-top: 0;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.page-blog-details .blog-details-home-clean__title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 2vw, 1rem);
+}
+
+.page-blog-details .blog-details-home-clean__lead {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.9375rem, 1.25vw + 0.5rem, 1.0625rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-home-clean__section {
+    margin-bottom: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-home-clean__section:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-home-clean__heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.0625rem, 1.75vw + 0.6rem, 1.25rem);
+    line-height: 1.35;
+    color: #1F77D6;
+    margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.page-blog-details .blog-details-home-clean__text {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0;
+}
+
+.page-blog-details .blog-details-home-clean__list {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+    padding-left: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+.page-blog-details .blog-details-home-clean__list li {
+    margin-bottom: 0.35rem;
+}
+
+.page-blog-details .blog-details-home-clean__list li:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-home-clean__section:last-child .blog-details-home-clean__list:last-child {
+    margin-bottom: 0;
+}
+
+/* Blog details only: Cost of Carpet Cleaning (carpet-cost) block (scoped – no effect on other pages) */
+.page-blog-details .blog-details-carpet-cost {
+    margin-top: 20px;
+    padding-top: 0;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.page-blog-details .blog-details-carpet-cost__title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 2vw, 1rem);
+}
+
+.page-blog-details .blog-details-carpet-cost__lead {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.9375rem, 1.25vw + 0.5rem, 1.0625rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-carpet-cost__section {
+    margin-bottom: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-carpet-cost__section:last-of-type {
+    margin-bottom: clamp(1.5rem, 4vw, 2rem);
+}
+
+.page-blog-details .blog-details-carpet-cost__heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.0625rem, 1.75vw + 0.6rem, 1.25rem);
+    line-height: 1.35;
+    color: #1F77D6;
+    margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.page-blog-details .blog-details-carpet-cost__text {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0;
+}
+
+.page-blog-details .blog-details-carpet-cost__list {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+    padding-left: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+.page-blog-details .blog-details-carpet-cost__list li {
+    margin-bottom: 0.35rem;
+}
+
+.page-blog-details .blog-details-carpet-cost__list li:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-carpet-cost__section:last-of-type .blog-details-carpet-cost__list:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-carpet-cost__image-wrap {
+    width: 100%;
+    margin-top: clamp(1.5rem, 4vw, 2.5rem);
+    border-radius: clamp(8px, 2vw, 12px);
+    overflow: hidden;
+}
+
+.page-blog-details .blog-details-carpet-cost__image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    vertical-align: middle;
+}
+
+/* Blog details only: Choosing a Carpet Cleaner (carpet-choose) block (scoped – no effect on other pages) */
+.page-blog-details .blog-details-carpet-choose {
+    margin-top: 20px;
+    padding-top: 0;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.page-blog-details .blog-details-carpet-choose__title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 2vw, 1rem);
+}
+
+.page-blog-details .blog-details-carpet-choose__lead {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.9375rem, 1.25vw + 0.5rem, 1.0625rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-carpet-choose__section {
+    margin-bottom: clamp(1.5rem, 4vw, 2.25rem);
+}
+
+.page-blog-details .blog-details-carpet-choose__section:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-carpet-choose__heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.0625rem, 1.75vw + 0.6rem, 1.25rem);
+    line-height: 1.35;
+    color: #1F77D6;
+    margin: 0 0 clamp(0.75rem, 2vw, 1rem);
+}
+
+.page-blog-details .blog-details-carpet-choose__heading--red {
+    color: #c53030;
+}
+
+.page-blog-details .blog-details-carpet-choose__list {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+    padding-left: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+.page-blog-details .blog-details-carpet-choose__list li {
+    margin-bottom: clamp(1rem, 2vw, 1.25rem);
+}
+
+.page-blog-details .blog-details-carpet-choose__list li:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-carpet-choose__list-heading {
+    display: block;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(0.9375rem, 1.25vw + 0.5rem, 1.0625rem);
+    color: #1F77D6;
+    margin-bottom: 0.35rem;
+}
+
+.page-blog-details .blog-details-carpet-choose__text {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 0 0;
+}
+
+.page-blog-details .blog-details-carpet-choose__list li > .blog-details-carpet-choose__text {
+    margin-top: 0;
+}
+
+.page-blog-details .blog-details-carpet-choose__section:last-child .blog-details-carpet-choose__list:last-child {
+    margin-bottom: 0;
+}
+
+/* Blog details only: Preparing for Carpet Cleaning (carpet-cleaning-preperation) block (scoped – no effect on other pages) */
+.page-blog-details .blog-details-prep {
+    margin-top: 20px;
+    padding-top: 0;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.page-blog-details .blog-details-prep__title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+    color: #1A202C;
+    margin: 0 0 clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-prep__section {
+    margin-bottom: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-prep__section:last-of-type {
+    margin-bottom: clamp(1.5rem, 4vw, 2rem);
+}
+
+.page-blog-details .blog-details-prep__heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.0625rem, 1.75vw + 0.6rem, 1.25rem);
+    line-height: 1.35;
+    color: #1F77D6;
+    margin: 0 0 clamp(0.75rem, 2vw, 1rem);
+}
+
+.page-blog-details .blog-details-prep__checklist {
+    list-style: none;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+    padding: 0;
+}
+
+.page-blog-details .blog-details-prep__check-item {
+    margin-bottom: clamp(0.75rem, 1.5vw, 1rem);
+    display: block;
+}
+
+.page-blog-details .blog-details-prep__check-item:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-prep__check-label {
+    display: block;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(0.9375rem, 1.25vw + 0.5rem, 1.0625rem);
+    color: #1F77D6;
+    margin-bottom: 0.25rem;
+}
+
+.page-blog-details .blog-details-prep__check-desc {
+    display: block;
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+}
+
+.page-blog-details .blog-details-prep__list {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+    padding-left: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+.page-blog-details .blog-details-prep__list li {
+    margin-bottom: 0.35rem;
+}
+
+.page-blog-details .blog-details-prep__list li:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-prep__section:last-of-type .blog-details-prep__list:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-prep__image-wrap {
+    width: 100%;
+    margin-top: clamp(1.5rem, 4vw, 2.5rem);
+    border-radius: clamp(8px, 2vw, 12px);
+    overflow: hidden;
+}
+
+.page-blog-details .blog-details-prep__image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    vertical-align: middle;
+}
+
+/* Blog details only: Maintaining & Common Problems (maintaining-problem) block (scoped – no effect on other pages) */
+.page-blog-details .blog-details-maintaining-problem {
+    margin-top: 20px;
+    padding-top: 0;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.page-blog-details .blog-details-maintaining-problem__title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+    color: #1A202C;
+    margin: 0 0 clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-maintaining-problem__title--section {
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+    margin-top: clamp(2rem, 4vw, 2.75rem);
+    margin-bottom: clamp(1rem, 2.5vw, 1.25rem);
+}
+
+.page-blog-details .blog-details-maintaining-problem__block {
+    margin-bottom: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-maintaining-problem__block:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-maintaining-problem__heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.0625rem, 1.75vw + 0.6rem, 1.25rem);
+    line-height: 1.35;
+    color: #1F77D6;
+    margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.page-blog-details .blog-details-maintaining-problem__text {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0;
+}
+
+.page-blog-details .blog-details-maintaining-problem__list {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+    padding-left: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+.page-blog-details .blog-details-maintaining-problem__list li {
+    margin-bottom: 0.35rem;
+}
+
+.page-blog-details .blog-details-maintaining-problem__list li:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-maintaining-problem__block:last-child .blog-details-maintaining-problem__list:last-child {
+    margin-bottom: 0;
+}
+
+/* Blog details only: Special Situations (homeowner) block (scoped – no effect on other pages) */
+.page-blog-details .blog-details-homeowner {
+    margin-top: 20px;
+    padding-top: 0;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.page-blog-details .blog-details-homeowner__title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+    color: #1A202C;
+    margin: 0 0 clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-homeowner__block {
+    margin-bottom: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-homeowner__block:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-homeowner__heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.0625rem, 1.75vw + 0.6rem, 1.25rem);
+    line-height: 1.35;
+    color: #1F77D6;
+    margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.page-blog-details .blog-details-homeowner__intro {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.page-blog-details .blog-details-homeowner__text {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0;
+}
+
+.page-blog-details .blog-details-homeowner__list {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+    padding-left: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+.page-blog-details .blog-details-homeowner__list li {
+    margin-bottom: 0.35rem;
+}
+
+.page-blog-details .blog-details-homeowner__list li:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-homeowner__block:last-child .blog-details-homeowner__list:last-child {
+    margin-bottom: 0;
+}
+
+/* Blog details only: Langley-Specific Tips (tips-for-maintaining) block (scoped – no effect on other pages) */
+.page-blog-details .blog-details-tips-maintaining {
+    margin-top: 20px;
+    padding-top: 0;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.page-blog-details .blog-details-tips-maintaining__title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+    color: #1A202C;
+    margin: 0 0 clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-tips-maintaining__block {
+    margin-bottom: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-tips-maintaining__block:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-tips-maintaining__heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.0625rem, 1.75vw + 0.6rem, 1.25rem);
+    line-height: 1.35;
+    color: #1F77D6;
+    margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.page-blog-details .blog-details-tips-maintaining__list {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+    padding-left: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+.page-blog-details .blog-details-tips-maintaining__list li {
+    margin-bottom: 0.35rem;
+}
+
+.page-blog-details .blog-details-tips-maintaining__list li:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-tips-maintaining__block:last-child .blog-details-tips-maintaining__list:last-child {
+    margin-bottom: 0;
+}
+
+/* Blog details only: Choosing Spots Carpet Cleaning (spot-cleaning) block (scoped – no effect on other pages) */
+.page-blog-details .blog-details-spot-cleaning {
+    margin-top: 20px;
+    padding-top: 0;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.page-blog-details .blog-details-spot-cleaning__title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 2vw, 1rem);
+}
+
+.page-blog-details .blog-details-spot-cleaning__lead {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.9375rem, 1.25vw + 0.5rem, 1.0625rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-spot-cleaning__block {
+    margin-bottom: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.page-blog-details .blog-details-spot-cleaning__block:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-spot-cleaning__heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.0625rem, 1.75vw + 0.6rem, 1.25rem);
+    line-height: 1.35;
+    color: #1F77D6;
+    margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.page-blog-details .blog-details-spot-cleaning__text {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0;
+}
+
+.page-blog-details .blog-details-spot-cleaning__list {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem);
+    padding-left: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+.page-blog-details .blog-details-spot-cleaning__list li {
+    margin-bottom: 0.35rem;
+}
+
+.page-blog-details .blog-details-spot-cleaning__list li:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-spot-cleaning__block:last-child .blog-details-spot-cleaning__list:last-child {
+    margin-bottom: 0;
+}
+
+/* Blog details only: Contact & Serving Areas (contact-tips) block (scoped – no effect on other pages) */
+.page-blog-details .blog-details-contact-tips {
+    margin-top: 20px;
+    padding-top: 0;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.page-blog-details .blog-details-contact-tips__title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+    color: #1A202C;
+    margin: 0 0 clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.page-blog-details .blog-details-contact-tips__contact {
+    list-style: none;
+    margin: 0 0 clamp(1.5rem, 3vw, 2rem);
+    padding: 0;
+}
+
+.page-blog-details .blog-details-contact-tips__contact-item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: clamp(0.5rem, 1.5vw, 0.75rem);
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.5;
+    color: #1A202C;
+}
+
+.page-blog-details .blog-details-contact-tips__contact-item:last-child {
+    margin-bottom: 0;
+}
+
+.page-blog-details .blog-details-contact-tips__icon {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #6B7280;
+}
+
+.page-blog-details .blog-details-contact-tips__icon svg {
+    width: clamp(18px, 4vw, 22px);
+    height: clamp(18px, 4vw, 22px);
+}
+
+.page-blog-details .blog-details-contact-tips__label {
+    font-weight: 500;
+    color: #1A202C;
+}
+
+.page-blog-details .blog-details-contact-tips__link {
+    color: #1F77D6;
+    text-decoration: none;
+}
+
+.page-blog-details .blog-details-contact-tips__link:hover {
+    text-decoration: underline;
+}
+
+.page-blog-details .blog-details-contact-tips__value {
+    color: #1F77D6;
+    font-weight: 500;
+}
+
+.page-blog-details .blog-details-contact-tips__areas-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.125rem, 2vw + 0.6rem, 1.375rem);
+    line-height: 1.35;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 2vw, 1rem);
+}
+
+.page-blog-details .blog-details-contact-tips__areas-list {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0 0 clamp(1rem, 2.5vw, 1.5rem);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.5rem;
+}
+
+.page-blog-details .blog-details-contact-tips__area-sep {
+    color: #6B7280;
+    font-weight: 700;
+    user-select: none;
+}
+
+.page-blog-details .blog-details-contact-tips__cta {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.6;
+    color: #1A202C;
+    margin: 0;
+}
+
 .location-hero__bg::after {
     content: "";
     position: absolute;
@@ -77,8 +1154,8 @@
 
 .location-hero__title {
     font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 48px;
-    line-height: 25.6px;
+    font-size: clamp(1.5rem, 4vw + 1.5rem, 48px);
+    line-height: 1.15;
     font-weight: 700;
     color: #fff;
     margin: 0;
@@ -108,9 +1185,19 @@
         min-height: clamp(220px, 38vh, 380px);
     }
 
-    .location-hero__title {
+    .location-hero__title,
+    .page-blog-details .location-hero__title {
         font-size: clamp(1.5rem, 3.5vw + 1rem, 2.25rem);
         line-height: 1.2;
+    }
+
+    .page-blog-details .location-hero__title {
+        max-width: 100%;
+    }
+
+    .page-blog-details .blog-intro__title {
+        font-size: clamp(1.2rem, 3vw + 0.9rem, 1.5rem);
+        line-height: 1.25;
     }
 }
 
@@ -119,10 +1206,16 @@
         min-height: clamp(200px, 35vh, 320px);
     }
 
-    .location-hero__title {
+    .location-hero__title,
+    .page-blog-details .location-hero__title {
         font-size: clamp(1.375rem, 5vw + 0.85rem, 2rem);
         line-height: 1.2;
         padding: 0 0.5rem;
+    }
+
+    .page-blog-details .blog-intro__title {
+        font-size: clamp(1.125rem, 4vw + 0.75rem, 1.4375rem);
+        line-height: 1.25;
     }
 }
 
@@ -132,10 +1225,16 @@
         min-height: clamp(160px, 32vh, 280px);
     }
 
-    .location-hero__title {
+    .location-hero__title,
+    .page-blog-details .location-hero__title {
         font-size: clamp(1.25rem, 6vw + 0.6rem, 1.75rem);
         line-height: 1.2;
         padding: 0 0.75rem;
+    }
+
+    .page-blog-details .blog-intro__title {
+        font-size: clamp(1.0625rem, 5vw + 0.6rem, 1.3125rem);
+        line-height: 1.3;
     }
 }
 
@@ -145,10 +1244,16 @@
         min-height: clamp(140px, 28vh, 240px);
     }
 
-    .location-hero__title {
+    .location-hero__title,
+    .page-blog-details .location-hero__title {
         font-size: clamp(1.125rem, 7vw + 0.4rem, 1.5rem);
         line-height: 1.2;
         padding: 0 1rem;
+    }
+
+    .page-blog-details .blog-intro__title {
+        font-size: clamp(1rem, 6vw + 0.5rem, 1.25rem);
+        line-height: 1.3;
     }
 }
 
@@ -158,7 +1263,8 @@
         min-height: clamp(180px, 60vh, 280px);
     }
 
-    .location-hero__title {
+    .location-hero__title,
+    .page-blog-details .location-hero__title {
         font-size: clamp(1.125rem, 3.5vh + 0.6rem, 1.5rem);
         line-height: 1.2;
     }
@@ -175,11 +1281,72 @@
     background: #fff;
 }
 
+.location-content h2 {
+    font-size: 20px;
+    line-height: 34.6px;
+    font-weight: 600;
+}
+
 .location-content__inner {
     display: grid;
     gap: clamp(2rem, 4vw, 3rem);
     grid-template-columns: 1fr;
     align-items: start;
+}
+
+/* location-content – responsive only (no desktop changes). Desktop = 992px+ */
+@media (max-width: 991px) {
+    .location-content {
+        padding-left: env(safe-area-inset-left, 0);
+        padding-right: env(safe-area-inset-right, 0);
+    }
+
+    .location-content__inner {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        gap: clamp(1.5rem, 4vw, 2.5rem);
+    }
+
+    .location-content .blogs-details-content,
+    .location-content__main {
+        min-width: 0;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .location-content {
+        padding-top: clamp(1.5rem, 4vw, 2.5rem);
+        padding-bottom: clamp(1.5rem, 4vw, 2.5rem);
+    }
+
+    .location-content__inner {
+        gap: clamp(1.25rem, 3vw, 2rem);
+    }
+}
+
+@media (max-width: 480px) {
+    .location-content {
+        padding-top: clamp(1.25rem, 4vw, 2rem);
+        padding-bottom: clamp(1.25rem, 4vw, 2rem);
+    }
+
+    .location-content__inner {
+        gap: 1.25rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .location-content {
+        padding-top: 1.25rem;
+        padding-bottom: 1.25rem;
+    }
+
+    .location-content__inner {
+        gap: 1rem;
+    }
 }
 
 .location-content__main {
@@ -1017,92 +2184,95 @@
     min-width: 0;
 }
 
+/* Location sidebar: search + categories (scoped to .location-sidebar__form-wrap only) */
 .location-sidebar__form-wrap {
-    position: relative;
-    background: rgba(31, 119, 214, 0.1);
-    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    min-width: 0;
+}
+
+.location-sidebar__form-wrap .location-sidebar__search-bar {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    max-width: 100%;
+    background: #3B82F6;
+    border-radius: clamp(10px, 2vw, 14px);
     overflow: hidden;
 }
 
-.location-sidebar__form-bg {
-    position: absolute;
-    inset: 0;
-    background-image: url("../assets/formBg.png");
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    opacity: 0.85;
-    pointer-events: none;
-}
-
-.location-sidebar__form {
-    position: relative;
-    z-index: 1;
-    padding: clamp(1.5rem, 4vw, 2rem);
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-}
-
-.location-sidebar__field {
-    display: flex;
-    flex-direction: column;
-    gap: 0.35rem;
-}
-
-.location-sidebar__field label {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 0.875rem;
-    font-weight: 500;
-    color: #1a1a1a;
-}
-
-.location-sidebar__field input[type="text"],
-.location-sidebar__field input[type="email"],
-.location-sidebar__field input[type="tel"],
-.location-sidebar__field select,
-.location-sidebar__field textarea {
+.location-sidebar__form-wrap .location-sidebar__search-input {
+    flex: 1;
+    min-width: 0;
+    padding: clamp(0.75rem, 2vw, 1rem) clamp(1rem, 2.5vw, 1.25rem);
     font-family: 'Inter', sans-serif;
-    font-size: 0.9375rem;
-    padding: 0.6rem 0.75rem;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    background: #fff;
-    color: #1a1a1a;
-    width: 100%;
-    box-sizing: border-box;
+    font-size: clamp(0.875rem, 1.5vw + 0.4rem, 1rem);
+    color: #fff;
+    background: transparent;
+    border: none;
+    outline: none;
 }
 
-.location-sidebar__field textarea {
-    resize: vertical;
-    min-height: 80px;
+.location-sidebar__form-wrap .location-sidebar__search-input::placeholder {
+    color: rgba(255, 255, 255, 0.85);
 }
 
-.location-sidebar__field--checkbox {
-    flex-direction: row;
+.location-sidebar__form-wrap .location-sidebar__search-btn {
+    flex-shrink: 0;
+    display: flex;
     align-items: center;
-    gap: 0.5rem;
+    justify-content: center;
+    width: clamp(44px, 12vw, 56px);
+    min-width: 44px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
 }
 
-.location-sidebar__field--checkbox input {
-    width: auto;
+.location-sidebar__form-wrap .location-sidebar__search-btn:hover {
+    opacity: 0.9;
 }
 
-.location-sidebar__field--checkbox label {
-    margin: 0;
+.location-sidebar__form-wrap .location-sidebar__search-btn svg {
+    width: clamp(18px, 4vw, 22px);
+    height: clamp(18px, 4vw, 22px);
 }
 
-.location-sidebar__row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.75rem;
+.location-sidebar__form-wrap .location-sidebar__categories-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.25rem, 2vw + 0.6rem, 1.5rem);
+    line-height: 1.3;
+    color: #1A202C;
+    margin: clamp(1.25rem, 3vw, 1.75rem) 0 clamp(0.75rem, 2vw, 1rem);
 }
 
-.location-sidebar__submit {
-    margin-top: 0.25rem;
-    width: 100%;
-    max-width: none;
-    min-height: 44px;
+.location-sidebar__form-wrap .location-sidebar__categories {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.location-sidebar__form-wrap .location-sidebar__category-item {
+    display: block;
+    padding: clamp(0.75rem, 2vw, 1rem) clamp(1rem, 2.5vw, 1.25rem);
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    font-weight: 400;
+    color: #4B5563;
+    text-decoration: none;
+    background: #F3F4F6;
+    border-radius: clamp(10px, 2vw, 14px);
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.location-sidebar__form-wrap .location-sidebar__category-item:hover {
+    background: #E5E7EB;
+    color: #1A202C;
 }
 
 /* Related articles */
@@ -1175,6 +2345,88 @@
     font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: 0.875rem;
     font-weight: 600;
+    color: #1F77D6;
+}
+
+/* Blog details sidebar only: Tags + Contact (scoped – no effect on other pages) */
+.blog-details-sidebar__tags-contact {
+    margin-top: clamp(1.5rem, 3vw, 2rem);
+    padding-top: clamp(1.25rem, 3vw, 1.75rem);
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    min-width: 0;
+}
+
+.blog-details-sidebar__tags-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.25rem, 2vw + 0.6rem, 1.5rem);
+    line-height: 1.3;
+    color: #1A202C;
+    margin: 0 0 clamp(0.75rem, 2vw, 1rem);
+}
+
+.blog-details-sidebar__tags {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.blog-details-sidebar__tag {
+    display: block;
+    padding: clamp(0.75rem, 2vw, 1rem) clamp(1rem, 2.5vw, 1.25rem);
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    font-weight: 400;
+    color: #1A202C;
+    text-decoration: none;
+    background: #F3F4F6;
+    border-radius: clamp(10px, 2vw, 14px);
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.blog-details-sidebar__tag:hover {
+    background: #E5E7EB;
+    color: #1A202C;
+}
+
+.blog-details-sidebar__contact-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.125rem, 1.75vw + 0.55rem, 1.375rem);
+    line-height: 1.35;
+    color: #1A202C;
+    margin: 55px 0 20px;
+}
+
+.blog-details-sidebar__contact {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.35rem, 1vw, 0.5rem);
+}
+
+.blog-details-sidebar__contact-line {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.875rem, 1.25vw + 0.45rem, 1rem);
+    line-height: 1.5;
+    color: #1A202C;
+    margin: 0;
+}
+
+.blog-details-sidebar__contact-label {
+    font-weight: 700;
+    color: #1F77D6;
+}
+
+.blog-details-sidebar__contact-line a {
+    color: #1A202C;
+    text-decoration: none;
+}
+
+.blog-details-sidebar__contact-line a:hover {
+    text-decoration: underline;
     color: #1F77D6;
 }
 
@@ -1397,9 +2649,6 @@
         height: 70px;
     }
 
-    .location-sidebar__form {
-        padding: clamp(1.25rem, 3vw, 1.75rem);
-    }
 }
 
 /* Mid-range phone */
@@ -1414,12 +2663,8 @@
     }
 }
 
-/* Small tablet / large phone: form row stacks */
+/* Small tablet / large phone */
 @media (max-width: 600px) {
-    .location-sidebar__row {
-        grid-template-columns: 1fr;
-    }
-
     .location-content__heading {
         font-size: clamp(1.125rem, 3.5vw + 0.65rem, 1.375rem);
     }
@@ -1481,10 +2726,6 @@
         font-size: 0.8125rem;
     }
 
-    .location-sidebar__field label {
-        font-size: 0.8125rem;
-    }
-
     .location-sidebar__article-meta {
         font-size: 0.75rem;
     }
@@ -1502,17 +2743,8 @@
         padding: 0.875rem 0;
     }
 
-    .location-sidebar__form {
-        padding: 1.25rem;
-    }
-
-    .location-sidebar__field input[type="text"],
-    .location-sidebar__field input[type="email"],
-    .location-sidebar__field input[type="tel"],
-    .location-sidebar__field select,
-    .location-sidebar__field textarea {
+    .location-sidebar__form-wrap .location-sidebar__search-input {
         font-size: 16px; /* prevents zoom on iOS */
-        padding: 0.65rem 0.75rem;
     }
 }
 
@@ -1885,6 +3117,12 @@
     background: #1964b8;
 }
 
+/* Surrey services grid: 20px left/right padding on all screen sizes */
+.page-surrey .services .services__grid {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
 /* ============================================
    Surrey page – Special Considerations (after FAQ, responsive)
    ============================================ */
@@ -2099,9 +3337,7 @@
    ============================================ */
 
 .surrey-cta {
-    padding: clamp(2rem, 5vw, 3rem) clamp(1rem, 4vw, 24px);
-    padding-left: env(safe-area-inset-left, 0);
-    padding-right: env(safe-area-inset-right, 0);
+    padding: clamp(2rem, 5vw, 3rem) 20px;
     background: #fff;
 }
 
@@ -2183,8 +3419,8 @@
 
 @media (max-width: 480px) {
     .surrey-cta {
-        padding-left: clamp(0.75rem, 4vw, 1rem);
-        padding-right: clamp(0.75rem, 4vw, 1rem);
+        padding-left: 20px;
+        padding-right: 20px;
     }
 
     .surrey-cta__inner {
@@ -2238,7 +3474,7 @@
     }
 
     .page-location img {
-        max-width: 100%;
+        /* max-width: 100%; */
         height: auto;
     }
 }
@@ -2330,14 +3566,16 @@
     }
 
     .page-surrey .services .services__grid {
-        flex-direction: column;
-        align-items: stretch;
+        flex-direction: row;
+        flex-wrap: wrap;
         width: 100%;
+        gap: 24px;
     }
 
     .page-surrey .services .services__card {
-        max-width: 100%;
-        width: 100%;
+        flex: 1 1 calc(50% - 12px);
+        max-width: calc(50% - 12px);
+        width: auto;
         min-height: min(400px, 50vw);
     }
 
@@ -2369,6 +3607,21 @@
     .page-surrey .location-faq__question {
         word-wrap: break-word;
         overflow-wrap: break-word;
+    }
+}
+
+/* 767px and below: 1 article per row */
+@media (max-width: 767px) {
+    .page-surrey .services .services__grid {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .page-surrey .services .services__card {
+        flex: 1 1 100%;
+        max-width: 100%;
+        width: 100%;
+        min-height: min(360px, 70vw);
     }
 }
 
